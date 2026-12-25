@@ -73,12 +73,20 @@
 
 ---
 
-### 📊 Telemetry & Operations
-*Live feed of my current development and research activity.*
+### 📊 2026 GitHub Activity
+*Current-year commits, your contribution streak, and the most-used languages across your public repositories.*
 
 <div align="center">
   <a href="https://github.com/0day-Uzi">
-    <img src="https://github-readme-stats.vercel.app/api?username=0day-Uzi&show_icons=true&hide_border=true&title_color=00d4ff&text_color=8b949e&icon_color=ff006e&bg_color=0d1117&disable_animations=true&cache_seconds=1800" alt="GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api?username=0day-Uzi&show_icons=true&hide=stars%2Cprs%2Cissues%2Ccontribs&hide_rank=true&custom_title=2026%20Commits&include_all_commits=false&hide_border=true&title_color=00d4ff&text_color=8b949e&icon_color=ff006e&bg_color=0d1117&disable_animations=true&cache_seconds=1800" alt="GitHub Stats" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/0day-Uzi">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0day-Uzi&layout=compact&langs_count=3&hide_border=true&title_color=00d4ff&text_color=8b949e&bg_color=0d1117&cache_seconds=1800" alt="Most-used repository languages" />
   </a>
 </div>
 
