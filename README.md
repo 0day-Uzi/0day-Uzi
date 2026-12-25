@@ -69,7 +69,7 @@
 | **`0H-1 → 0H-4`** | **AI & Agentic Stack** | Agent skills, `DESIGN.md` specs, MCP servers, local LLMs & AI security |
 
 
-> **Discord:** `xof_uzi` | **Google Chat / Email:** `uzmanbad@gmail.com`
+> **Discord:** `xof_uzi`
 
 ---
 
@@ -78,7 +78,7 @@
 
 <div align="center">
   <a href="https://github.com/0day-Uzi">
-    <img src="https://github-readme-stats.vercel.app/api?username=0day-Uzi&show_icons=true&hide_border=true&title_color=00d4ff&text_color=8b949e&icon_color=ff006e&bg_color=0d1117&disable_animations=true" alt="GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api?username=0day-Uzi&show_icons=true&hide_border=true&title_color=00d4ff&text_color=8b949e&icon_color=ff006e&bg_color=0d1117&disable_animations=true&cache_seconds=1800" alt="GitHub Stats" />
   </a>
 </div>
 
@@ -86,6 +86,6 @@
 
 <div align="center">
   <a href="https://github.com/0day-Uzi">
-    <img src="https://streak-stats.demolab.com/?user=0day-Uzi&hide_border=true&title_color=00d4ff&text_color=8b949e&icon_color=ff006e&bg_color=0d1117&sideNums=00d4ff&sideLabels=8b949e&ring=ff006e&fire=ff006e&currStreakLabel=00d4ff" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com/?user=0day-Uzi&hide_border=true&title_color=00d4ff&text_color=8b949e&icon_color=ff006e&bg_color=0d1117&sideNums=00d4ff&sideLabels=8b949e&ring=ff006e&fire=ff006e&currStreakLabel=00d4ff&cache_seconds=1800" alt="GitHub Streak" />
   </a>
 </div>
