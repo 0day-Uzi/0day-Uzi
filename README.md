@@ -48,6 +48,26 @@
     <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
   </a>
 </p>
+    ### 🗂️ Curated Intel & AI Search Index
+    *Structured GitHub Star Lists (`0A` → `0H`) covering Red/Blue tooling, C2 infra, and the modern Agentic AI stack.*
+
+    <p align="left">
+      <a href="https://github.com/0day-Uzi?tab=stars" target="_blank">
+        <img src="https://img.shields.io/badge/Browse_All_Lists_(0A–0H)-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff" alt="Browse Star Lists" />
+      </a>
+    </p>
+
+    | Index | Category | Purpose |
+    | :--- | :--- | :--- |
+    | **`0A`** | **Master Indexes** | Phonebooks & directories — search when you're lost |
+    | **`0B`** | **Active Arsenal (Red Team)** | Engagement & CTF offensive tools cloned often |
+    | **`0C`** | **The Watchtower (Blue Team)** | Detection, defense, DFIR & investigation tools |
+    | **`0D`** | **Knowledge Base** | Cheat sheets, payloads & technical write-ups |
+    | **`0E`** | **Heavy Artillery (C2 & Infra)** | Full-scope lab & simulation frameworks |
+    | **`0F`** | **Sector Specific** | Specialized & niche security domains |
+    | **`0G`** | **Claude Code** | Claude-specific workflows & plugins |
+    | **`0H-1 → 0H-4`** | **AI & Agentic Stack** | Agent skills, `DESIGN.md` specs, MCP servers, local LLMs & AI security |
+
 
 > **Discord:** `xof_uzi` | **Google Chat / Email:** `uzmanbad@gmail.com`
 
